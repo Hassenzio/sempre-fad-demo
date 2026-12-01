@@ -128,7 +128,7 @@
     if (resource.type === "video-session") return "Esplora i 9 video";
     if (isVideoResource(resource)) return "Guarda la videolezione";
     if (resource.type === "pdf-guide") return "Apri la presentazione";
-    return "Sfoglia il flipbook";
+    return "Sfoglia il Contenuto Multimediale";
   };
 
   const homeView = () => {
@@ -203,7 +203,7 @@
           icon(homepageIcons[index], "home-module-icon")
         ]),
         element("p", { className: "home-module-category", text: videoSession
-          ? `1 flipbook · ${videoSession.sections.reduce((total, group) => total + group.videos.length, 0)} video`
+          ? `1 Contenuto Multimediale · ${videoSession.sections.reduce((total, group) => total + group.videos.length, 0)} video`
           : available ? `${resourceCount} ${resourceCount === 1 ? "contenuto disponibile" : "contenuti disponibili"}` : module.statusLabel }),
         element("h3", { text: module.subtitle }),
         element("p", { className: "home-module-summary", text: module.description }),
@@ -593,7 +593,7 @@
       : resource.type === "comic" ? "Fumetto"
       : resource.id === "videoclip-primo-contatto" ? "Videoclip"
       : resource.id === "flipbook"
-        ? "Flipbook"
+        ? "Contenuto Multimediale"
         : `Parte ${resource.order}`);
 
     const mediaViewport = element("div", {

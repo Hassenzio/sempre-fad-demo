@@ -67,9 +67,9 @@ window.courseData = Object.freeze({
               order: 4,
               type: "heyzine",
               category: "Materiale di approfondimento",
-              title: "Flipbook interattivo",
+              title: "Contenuto Multimediale interattivo",
               description: "La presentazione del Modulo 1 in un formato sfogliabile e consultabile.",
-              iframeTitle: "Flipbook Capitolo 1 Modulo 1",
+              iframeTitle: "Contenuto Multimediale Capitolo 1 Modulo 1",
               embedUrl: "https://heyzine.com/flip-book/a28fa091cf.html"
             }
           ]
@@ -84,7 +84,7 @@ window.courseData = Object.freeze({
           statusLabel: "Disponibile in demo",
           sourceItems: [
             "Presentazione guida: condizioni cliniche e prevenzione evidence-based",
-            "Flipbook di approfondimento"
+            "Contenuto Multimediale di approfondimento"
           ],
           resources: [
             {
@@ -102,9 +102,9 @@ window.courseData = Object.freeze({
               order: 2,
               type: "heyzine",
               category: "Materiale di approfondimento",
-              title: "Flipbook — Salute orale e prevenzione",
+              title: "Contenuto Multimediale — Salute orale e prevenzione",
               description: "Materiale sfogliabile di approfondimento collegato al Modulo 2, consultabile direttamente nel percorso formativo.",
-              iframeTitle: "Flipbook Capitolo 1 Modulo 2",
+              iframeTitle: "Contenuto Multimediale Capitolo 1 Modulo 2",
               embedUrl: "https://heyzine.com/flip-book/4cf4337c85.html"
             }
           ]
@@ -118,7 +118,7 @@ window.courseData = Object.freeze({
           status: "available",
           statusLabel: "Disponibile in demo",
           sourceItems: [
-            "Flipbook: L'adattamento del Setting Odontoiatrico e la Gestione della Visita",
+            "Contenuto Multimediale: L'adattamento del Setting Odontoiatrico e la Gestione della Visita",
             "Sessione 2: nove video pillole e interviste in tre sezioni"
           ],
           resources: [
@@ -127,9 +127,9 @@ window.courseData = Object.freeze({
               order: 1,
               type: "heyzine",
               category: "Materiale di approfondimento",
-              title: "Flipbook: L'adattamento del Setting Odontoiatrico e la Gestione della Visita",
+              title: "Contenuto Multimediale: L'adattamento del Setting Odontoiatrico e la Gestione della Visita",
               description: "Materiale sfogliabile del Modulo 3, consultabile direttamente nel percorso formativo.",
-              iframeTitle: "Flipbook Capitolo 1 Modulo 3",
+              iframeTitle: "Contenuto Multimediale Capitolo 1 Modulo 3",
               embedUrl: "https://heyzine.com/flip-book/43d79e0d7c.html"
             },
             {
@@ -196,7 +196,7 @@ window.courseData = Object.freeze({
           status: "available",
           statusLabel: "Disponibile in demo",
           sourceItems: [
-            "Flipbook: Accoglienza e costruzione della fiducia",
+            "Contenuto Multimediale: Accoglienza e costruzione della fiducia",
             "Presentazione del modulo",
             "Video sulle storie sociali",
             "Storia a fumetti"
@@ -235,8 +235,8 @@ window.courseData = Object.freeze({
           number: 2,
           title: "Modulo 2",
           subtitle: "CAA e strumenti educativi",
-          description: "Comunicazione Aumentativa Alternativa, agende visive, token economy, contratto e social stories. Due contenuti disponibili: il flipbook e la Card Interview con Riccardo Del Lupo e Andrea Fattori.",
-          menuSummary: "2 contenuti: Flipbook e Card Interview",
+          description: "Comunicazione Aumentativa Alternativa, agende visive, token economy, contratto e social stories. Due contenuti disponibili: il Contenuto Multimediale e la Card Interview con Riccardo Del Lupo e Andrea Fattori.",
+          menuSummary: "2 contenuti: Contenuto Multimediale e Card Interview",
           status: "available",
           statusLabel: "Disponibile in demo",
           sourceItems: [
