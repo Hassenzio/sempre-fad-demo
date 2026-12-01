@@ -899,7 +899,7 @@
             }),
             element("p", {
               className: "availability-note",
-              text: hasAvailable ? "I Moduli 1 e 2 sono disponibili nella demo. Gli altri contenuti sono in preparazione." : "I contenuti di questo capitolo non sono inclusi nella versione dimostrativa."
+              text: hasAvailable ? "I Moduli 1, 2 e 3 sono disponibili nella demo. Gli altri contenuti sono in preparazione." : "I contenuti di questo capitolo non sono inclusi nella versione dimostrativa."
             }),
             element("div", { className: "button-row" }, [
               buttonLink("Torna al percorso", "#/", "secondary")

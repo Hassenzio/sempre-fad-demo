@@ -273,14 +273,23 @@ window.courseData = Object.freeze({
           title: "Modulo 3",
           subtitle: "Pillole e approfondimenti",
           description: "Presentazione e contributi video di approfondimento; ulteriori materiali restano da validare.",
-          status: "coming-soon",
-          statusLabel: "Contenuti in preparazione",
+          status: "available",
+          statusLabel: "Disponibile in demo",
           sourceItems: [
             "Presentazione del modulo",
             "Contributo video di Marco Pisoni",
             "Materiali ulteriori da validare"
           ],
-          resources: []
+          resources: [{
+            id: "flipbook",
+            order: 1,
+            type: "heyzine",
+            category: "Materiale di approfondimento",
+            title: "Empatia, Lavoro di Équipe e Gestione delle Crisi Emotive",
+            description: "Materiale sfogliabile del Capitolo 2, Modulo 3.",
+            iframeTitle: "Empatia, Lavoro di Équipe e Gestione delle Crisi Emotive",
+            embedUrl: "https://heyzine.com/flip-book/753b490293.html"
+          }]
         }
       ]
     },
