@@ -297,22 +297,22 @@ window.courseData = Object.freeze({
       id: "capitolo-3",
       number: 3,
       title: "Capitolo 3",
-      status: "coming-soon",
-      statusLabel: "Contenuti in preparazione",
-      description: "L’Iter Rivelato è un percorso di autovalutazione narrativa che accompagna il team lungo le cinque tappe dell’esperienza del paziente.",
+      status: "available",
+      statusLabel: "Autovalutazione disponibile",
+      description: "L’Iter Rivelato è un percorso di autovalutazione pratica che accompagna il team lungo le cinque tappe dell’esperienza del paziente.",
       modules: [
         {
           id: "modulo-1",
           number: 1,
           title: "Modulo 1",
           subtitle: "Lo Specchio del Team",
-          description: "Vignette narrative e strumenti di autovalutazione aiutano il team a osservare il proprio modo di accogliere, comunicare e accompagnare.",
-          status: "coming-soon",
-          statusLabel: "Contenuti in preparazione",
+          description: "Cinque test di autovalutazione sulle capacità di accoglienza e dialogo del team odontoiatrico.",
+          status: "available",
+          statusLabel: "Autovalutazione disponibile",
           sourceItems: [
             "Serie 1 — Come mi racconto",
             "Serie 2 — Cosa farei davvero",
-            "Riscontro personalizzato previsto"
+            "Riscontro dopo ogni tappa"
           ],
           stages: [
             {

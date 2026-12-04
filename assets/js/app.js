@@ -899,7 +899,7 @@
             }),
             element("p", {
               className: "availability-note",
-              text: hasAvailable ? "I Moduli 1, 2 e 3 sono disponibili nella demo. Gli altri contenuti sono in preparazione." : "I contenuti di questo capitolo non sono inclusi nella versione dimostrativa."
+              text: chapter.number === 3 ? "Il Modulo 1 include cinque tappe di autovalutazione." : hasAvailable ? "I Moduli 1, 2 e 3 sono disponibili nella demo. Gli altri contenuti sono in preparazione." : "I contenuti di questo capitolo non sono inclusi nella versione dimostrativa."
             }),
             element("div", { className: "button-row" }, [
               buttonLink("Torna al percorso", "#/", "secondary")
@@ -912,14 +912,14 @@
     if (!chapter.modules.length) return view(intro);
 
     const stagedModule = chapter.modules.find((module) => module.stages?.length);
-    const outline = section("chapter-outline", [
+    const outline = section(chapter.number === 3 ? "chapter-outline assessment-overview" : "chapter-outline", [
       element("div", { className: "section-shell" }, [
         element("div", { className: "roadmap-heading" }, [
           element("div", {}, [
-            eyebrow("CONTENUTI DALLA BASE EDITORIALE"),
-            element("h2", { text: "La struttura prevista." })
+            chapter.number === 3 ? null : eyebrow("CONTENUTI DALLA BASE EDITORIALE"),
+            element("h2", { text: chapter.number === 3 ? "Il modulo di autovalutazione" : "La struttura prevista." })
           ]),
-          element("p", {
+          chapter.number === 3 ? null : element("p", {
             text: hasAvailable ? "Esplora i moduli disponibili; gli altri contenuti sono in preparazione." : "I moduli sono mostrati per descrivere l’architettura futura. Non contengono ancora risorse navigabili."
           })
         ]),
@@ -949,7 +949,7 @@
                 eyebrow("L’ITER RIVELATO · CINQUE TAPPE"),
                 element("h2", { text: "Dal primo contatto alla continuità." }),
                 element("p", {
-                  text: "Ogni tappa parte da una storia e apre uno spazio di autovalutazione. La demo ne anticipa la sequenza, senza raccogliere risposte o calcolare risultati."
+                  text: "Ogni tappa include domande sulle tue abitudini, due decisioni operative e un riscontro immediato."
                 })
               ]),
               element("ol", { className: "stage-path" },
@@ -1105,6 +1105,7 @@
     else if (path === "/capitolo/1") page = chapterOneView();
     else if (path === "/capitolo/2") page = comingSoonView(data.chapters[1]);
     else if (path === "/capitolo/3") page = comingSoonView(data.chapters[2]);
+    else if (path === "/capitolo/3/modulo/1") page = window.teamAssessmentView({ element, breadcrumb, buttonLink, chapter: data.chapters[2] });
     else if (path === "/informazioni") page = informationView();
     else {
       const moduleMatch = path.match(/^\/capitolo\/([123])\/modulo\/(\d+)$/);
